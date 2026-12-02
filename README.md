@@ -93,5 +93,10 @@ These are planning heuristics, not personalised financial advice.
 
 - `finance_tracker.py` — CLI, JSON persistence, goal and month calculations.
 - `README.md` — product description and usage.
+- `LICENSE` — MIT license.
 
 No real personal or financial data is included.
+
+## License
+
+This project is released under the MIT License. See [LICENSE](LICENSE).
